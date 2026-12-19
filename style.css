@@ -227,6 +227,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
   aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center top;
 }
 .card > img[src*="projet-jgw"] { object-position: center; }
+.card > img[src*="projet-atelio"] { object-position: center 33%; }
 
 /* Parcours */
 .edu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
