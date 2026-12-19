@@ -333,3 +333,19 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .thanks .wrap { display: grid; justify-items: start; gap: 1.75rem; }
 .thanks .logo { margin-bottom: 1.5rem; }
 .thanks h1 { max-width: 40rem; }
+
+/* ---------- V1.5 : AI Lab ---------- */
+#ai-lab { background: var(--sage); }
+#ai-lab .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+#ai-lab .card { background: var(--white); border-radius: 1.5rem; padding: 2rem; display: grid; gap: 1rem; }
+#ai-lab .card h3 { font-size: 1.375rem; font-weight: 600; color: var(--green); }
+#ai-lab .card p { color: var(--ink-2); font-size: 1rem; line-height: 1.55; }
+#ai-lab .card.c2 { border-left: 4px solid var(--purple); }
+#ai-lab .card.c3 { border-left: 4px solid var(--blue); }
+
+@media (max-width: 61.9375rem) {
+  #ai-lab .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 47.9375rem) {
+  #ai-lab .cards { grid-template-columns: 1fr; }
+}
