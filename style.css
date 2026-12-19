@@ -1,4 +1,4 @@
-/* Jean WELAKO · design inspiré de kanesherwell.com : sauge, vert profond, General Sans */
+﻿/* Jean WELAKO · design inspiré de kanesherwell.com : sauge, vert profond, General Sans */
 
 @font-face { font-family: "General Sans"; src: url("fonts/general-sans-300.woff2") format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "General Sans"; src: url("fonts/general-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -340,6 +340,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 #ai-lab .card { background: var(--white); border-radius: 1.5rem; padding: 2rem; display: grid; gap: 1rem; }
 #ai-lab .card h3 { font-size: 1.375rem; font-weight: 600; color: var(--green); }
 #ai-lab .card p { color: var(--ink-2); font-size: 1rem; line-height: 1.55; }
+#ai-lab .card.c1 { border-left: 4px solid var(--green); }
 #ai-lab .card.c2 { border-left: 4px solid var(--purple); }
 #ai-lab .card.c3 { border-left: 4px solid var(--blue); }
 
