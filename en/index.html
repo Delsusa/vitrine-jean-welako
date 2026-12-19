@@ -287,13 +287,14 @@
         </div>
 
         <!--
-          FUTURE FORM CONNECTION
-          The site is static and no host has been chosen yet: this form sends nothing.
-          To connect it: replace action="#" with the URL of the chosen form service or host,
-          keep method="post", then remove the data-pending attribute (script.js then stops intercepting submission).
-          The "site_web" field is an anti-spam trap (honeypot): any submission where it is filled must be discarded by the service.
+          FORM CONNECTED TO NETLIFY FORMS
+          Netlify detects this form at deploy time (data-netlify) and stores submissions under the name "contact".
+          The "site_web" field is the anti-spam trap declared in netlify-honeypot.
+          Outside Netlify (e.g. opened locally), submission does not go through: write to g.welako@gmail.com.
         -->
-        <form class="form" action="#" method="post" data-pending novalidate>
+        <form class="form" name="contact" action="/en/thank-you.html" method="post" data-netlify="true" netlify-honeypot="site_web" novalidate>
+          <input type="hidden" name="form-name" value="contact">
+          <input type="hidden" name="langue" value="EN">
           <div class="field">
             <label for="f-name">Name</label>
             <input id="f-name" name="nom" type="text" autocomplete="name" required>

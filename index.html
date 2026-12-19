@@ -287,13 +287,14 @@
         </div>
 
         <!--
-          BRANCHEMENT FUTUR DU FORMULAIRE
-          Le site est statique et l'hébergeur n'est pas encore choisi : le formulaire n'envoie rien.
-          Pour le brancher : remplacer action="#" par l'URL du service de formulaires ou de l'hébergeur retenu,
-          garder method="post", puis retirer l'attribut data-pending (script.js cesse alors d'intercepter l'envoi).
-          Le champ "site_web" est un piège anti-spam (honeypot) : tout envoi où il est rempli doit être ignoré côté service.
+          FORMULAIRE BRANCHÉ SUR NETLIFY FORMS
+          Netlify détecte ce formulaire au déploiement (data-netlify) et enregistre les envois sous le nom "contact".
+          Le champ "site_web" est le piège anti-spam déclaré dans netlify-honeypot.
+          Hors Netlify (ex. ouverture locale), l'envoi n'aboutit pas : écrire à g.welako@gmail.com.
         -->
-        <form class="form" action="#" method="post" data-pending novalidate>
+        <form class="form" name="contact" action="/merci.html" method="post" data-netlify="true" netlify-honeypot="site_web" novalidate>
+          <input type="hidden" name="form-name" value="contact">
+          <input type="hidden" name="langue" value="FR">
           <div class="field">
             <label for="f-nom">Nom</label>
             <input id="f-nom" name="nom" type="text" autocomplete="name" required>

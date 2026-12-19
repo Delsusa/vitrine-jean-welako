@@ -327,3 +327,9 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .stats { grid-template-columns: 1fr; gap: 1.5rem; }
   .hero-actions .btn { width: 100%; }
 }
+
+/* ---------- Page de remerciement (formulaire Netlify) ---------- */
+.thanks { min-height: 100vh; display: grid; align-items: center; padding-block: var(--section); }
+.thanks .wrap { display: grid; justify-items: start; gap: 1.75rem; }
+.thanks .logo { margin-bottom: 1.5rem; }
+.thanks h1 { max-width: 40rem; }
