@@ -124,7 +124,7 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
 .family-ai { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem clamp(2rem, 4vw, 4rem); padding: clamp(1.75rem, 4vw, 3.5rem); border-radius: 0.5rem; background: var(--deep); color: #D5DFEA; }
 .family-ai h3 { color: var(--white); font-size: clamp(1.625rem, 3vw, 2.25rem); }
 .family-ai ul { columns: 2; column-gap: 3rem; }
-.family-ai li { break-inside: avoid; padding-bottom: 1.5rem; font-size: 1rem; line-height: 1.55; }
+.family-ai li { break-inside: avoid; padding-bottom: 0.9rem; font-size: 1rem; line-height: 1.55; }
 .family-ai strong { display: block; color: var(--white); font-weight: 600; }
 
 /* ---------- Projets : études de cas ---------- */
@@ -158,6 +158,26 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
 .node path { stroke: #4C617A; }
 .node-key rect { fill: var(--deep); stroke: var(--cyan); }
 .node text { fill: var(--white); font: 600 20px var(--font); text-anchor: middle; }
+
+
+/* ---------- V3 légère : badges, CTA intermédiaires, méthode ---------- */
+.case-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+.badge { display: inline-flex; align-items: center; min-height: 1.75rem; padding: 0.2rem 0.75rem; border: 1px solid transparent; border-radius: 999px; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.02em; }
+.badge-live { background: var(--deep); color: var(--white); }
+.badge-demo { background: #EAF7F9; border-color: var(--cyan); color: var(--deep); }
+.badge-dev { background: var(--paper); border-color: var(--line); color: var(--muted); }
+.tech-label { margin-left: 0.5rem; font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
+.chip { display: inline-flex; align-items: center; min-height: 1.75rem; padding: 0.2rem 0.65rem; border: 1px solid var(--line); border-radius: 999px; background: var(--white); font-size: 0.8125rem; font-weight: 600; color: var(--deep); }
+.mid-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-top: clamp(3.5rem, 7vw, 5.5rem); padding-top: 2rem; border-top: 1px solid var(--line); }
+.mid-cta p { font-size: clamp(1.25rem, 2.4vw, 1.625rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.02em; color: var(--night); }
+.mid-cta-night { border-top-color: #34465C; }
+.mid-cta-night p { color: var(--white); }
+.btn-on-night { background: var(--white); border-color: var(--white); color: var(--night); }
+.btn-on-night:hover { background: #EAF7F9; border-color: var(--cyan); color: var(--night); }
+.method-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem clamp(2rem, 5vw, 4.5rem); }
+.method-item { border-top: 2px solid var(--night); padding-top: 1.5rem; }
+.method-item h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.015em; }
+.method-item p { margin-top: 0.75rem; max-width: 34rem; }
 
 /* ---------- Parcours ---------- */
 .timeline li { position: relative; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 0 4rem; padding-bottom: 3.25rem; }
@@ -248,7 +268,7 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 48rem) {
-  .hero-grid, .about-text, .families, .lab, .extras, .contact, .form, .certs { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid, .about-text, .families, .lab, .method-grid, .extras, .contact, .form, .certs { grid-template-columns: minmax(0, 1fr); }
   .hero-grid { grid-template-rows: none; }
   .hero h1 { padding-top: 0; }
   .portrait { grid-column: auto; grid-row: auto; margin-top: 1.75rem; }
