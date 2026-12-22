@@ -2,7 +2,7 @@
 (function () {
   var en = document.documentElement.lang === 'en';
 
-  // 1. Menu mobile (bouton rond visible sous 768 px)
+  // 1. Menu mobile (bouton visible jusqu’à 1024 px)
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('nav');
   if (toggle && nav) {
