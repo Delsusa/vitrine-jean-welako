@@ -1,4 +1,4 @@
-﻿/* Jean WELAKO · design inspiré de kanesherwell.com : sauge, vert profond, General Sans */
+/* Jean WELAKO · design inspiré de kanesherwell.com : sauge, vert profond, General Sans */
 
 @font-face { font-family: "General Sans"; src: url("fonts/general-sans-300.woff2") format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "General Sans"; src: url("fonts/general-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -231,7 +231,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 
 /* Parcours */
 .edu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
-.edu li { background: var(--white); border-radius: 1.5rem; padding: 2rem; display: grid; align-content: start; gap: 0.75rem; }
+.edu li { background: var(--sage); border-radius: 1.5rem; padding: 2rem; display: grid; align-content: start; gap: 0.75rem; }
 .school { color: var(--green-2); font-weight: 600; font-size: 0.9375rem; }
 .edu h3 { font-size: 1.375rem; font-weight: 500; line-height: 1.3; }
 .mention { color: var(--ink-2); font-size: 1rem; }
@@ -343,9 +343,9 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .thanks h1 { max-width: 40rem; }
 
 /* ---------- V1.5 : AI Lab ---------- */
-#ai-lab { background: var(--sage); }
+#ai-lab { background: var(--white); }
 #ai-lab .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
-#ai-lab .card { background: var(--white); border-radius: 1.5rem; padding: 2rem; display: grid; gap: 1rem; }
+#ai-lab .card { background: var(--sage); border-radius: 1.5rem; padding: 2rem; display: grid; gap: 1rem; }
 #ai-lab .card h3 { font-size: 1.375rem; font-weight: 600; color: var(--green); }
 #ai-lab .card p { color: var(--ink-2); font-size: 1rem; line-height: 1.55; }
 #ai-lab .card.c1 { border-left: 4px solid var(--green); }
@@ -358,3 +358,16 @@ a, button { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 47.9375rem) {
   #ai-lab .cards { grid-template-columns: 1fr; }
 }
+
+
+/* ---------- V1.5 ciblée : preuves & conversion ---------- */
+.hero-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; padding-bottom: 2.5rem; }
+.hero-proof .certs-label { width: auto; }
+.hero-proof a { font-weight: 600; color: var(--green); text-underline-offset: 0.2em; }
+.hero-proof a:hover { color: var(--green-2); }
+.timeline-intro { color: var(--ink-2); line-height: 1.55; max-width: 38rem; margin: -0.5rem 0 2rem; }
+.t-meta span:last-child { font-weight: 600; color: var(--green-2); }
+.card-link a { color: var(--white); font-weight: 600; text-underline-offset: 0.2em; }
+.proof-link a { color: var(--green); font-weight: 600; text-underline-offset: 0.2em; }
+.proof-link a:hover { color: var(--green-2); }
+#contact { border-top: 1px solid var(--line); }
